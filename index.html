@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q3 Skills Test</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend&family=Orbitron&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <script src="main.js"></script>
+    
+    <header>
+        
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="javascript:void(0)">Cine Sophia Ticket Registrations</a>
+            
+            
+    </header>
+    <form>
+    <div class="container-fluid">
+        <h1>
+            Cine Sophia Tickets
+        </h1>
+    </div>
+    </form>
+        
+            </div>
+        </nav>
+    <main>
+        <div class="container-fluid">
+            <form>
+                
+                <h2>In order to qualify for tickets, please enter the following details.</h2>
+                <br>
+                <h4>Student Details: </h4>
+                <label>Full Name: </label>
+                <input type ="text" id="name" readonly class="form-control">
+                <br><br>
+        
+                <h4>Ticket Selection: </h4>
+                <label>Quantity:</label>
+                <input type="number" id="ticketCount" class="form-control" placeholder="Enter Ticket Count. (e.g. 1, 4.)" value="0" min="0">
+                <br><br>
+                
+                <h4>Payment Details: </h4>
+                <label>Subtotal: </label>
+                <input type ="number" id="subTotalPrice" readonly class="form-control" value="0.00">
+                <label>Admin Fee: </label>
+                <input type ="number" id="administratorFee" readonly class="form-control" value="50.00">
+                <label>Total: </label>
+                <input type ="number" id="totalPrice" readonly class="form-control" value="0.00">
+ 
+                <br><br>
+                <button type="button1" class="btn btn-primary mt-3" onclick="ticketsPrice()">Complete Registration</button>
+                <button class="btn btn-primary mt-3" onclick="window.location.reload()">Refresh</button>
+
+
+            </form>
+        </div>
+
+    
+
+</body>
